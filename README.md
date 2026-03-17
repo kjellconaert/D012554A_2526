@@ -18,53 +18,61 @@
 ## Grading
 
 - Microteaching: 15%
-    - Presentation (~15 min) Monday 16/03 9:00
-    - [Description microteaching](https://github.com/CompOmics/D012554A_2025/blob/main/assignments/microteaching_presentations.md)
+  - Presentation (~15 min) Monday 16/03 9:00
+  - [Description microteaching](https://github.com/CompOmics/D012554A_2025/blob/main/assignments/microteaching_presentations.md)
 - Kaggle Jupyter notebook: 15%
-    - Hand-in Friday 20/03 23:59 (ralf.gabriels@ugent.be & robbin.bouwmeester@ugent.be)
-    - [Description Jupyter notebook](https://github.com/CompOmics/D012554A_2025/blob/main/assignments/kaggle_jupyter_notebook.md)
+  - Hand-in Friday 20/03 23:59 (ralf.gabriels@ugent.be & robbin.bouwmeester@ugent.be)
+  - [Description Jupyter notebook](https://github.com/CompOmics/D012554A_2025/blob/main/assignments/kaggle_jupyter_notebook.md)
 - Kaggle written report: 20%
-    - Hand-in Friday 20/03 23:59 (ralf.gabriels@ugent.be & robbin.bouwmeester@ugent.be)
-    - [Description written report](https://github.com/CompOmics/D012554A_2025/blob/main/assignments/kaggle_written_report.md)
+  - Hand-in Friday 20/03 23:59 (ralf.gabriels@ugent.be & robbin.bouwmeester@ugent.be)
+  - [Description written report](https://github.com/CompOmics/D012554A_2025/blob/main/assignments/kaggle_written_report.md)
 - Written exam: 50%
-    - Theoretical exam Thursday 18/06 13:00
+  - Theoretical exam Thursday 18/06 13:00
+
+## Lecture "recordings"
+
+For those unable to attend the lectures these lectures cover the classical ML part (week 1):
+
+[Lecture classical ML, dr. Sven Degroeve](https://www.youtube.com/playlist?list=PLv5LrvIzDSWZXAyIJmXgQ-ezCFELN8b5e)
 
 ## Schedule
 
 <details>
 
-| Week | Weekdag | Start datum | Starttijd | Eind datum | Eindtijd | Aard | Lokaal, Gebouw, Campus | Lesgever | Practicumhelper | Commentaar | Commentaar |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| W 10 | Maandag | 02-03-2026 | 08:30 | 02-03-2026 | 11:30 | hoorcollege | Leslokaal 3.1. K3. Campus UZ Gent | Robbin Bouwmeester |  | Introduction + regression |
-| W 10 | Maandag | 02-03-2026 | 13:00 | 02-03-2026 | 16:00 | werkcollege | Leslokaal 3.2. K3. Campus UZ Gent |  | Alireza | SimpleLR |
-| W 10 | Dinsdag | 03-03-2026 | 08:30 | 03-03-2026 | 11:30 | hoorcollege | Leslokaal 3.1. K3. Campus UZ Gent | Robbin Bouwmeester |  | logistic regression + regularization |
-| W 10 | Dinsdag | 03-03-2026 | 13:00 | 03-03-2026 | 16:00 | werkcollege | Leslokaal -1.2. B3. Campus UZ Gent |  |  | Model\_selection |
-| W 10 | Woensdag | 04-03-2026 | 08:30 | 04-03-2026 | 11:30 | hoorcollege | Auditorium C. Dwarsgebouw Links. Campus UZ Gent | Robbin Bouwmeester |  | Model complexity + bias and variance |
-| W 10 | Woensdag | 04-03-2026 | 13:00 | 04-03-2026 | 16:00 | werkcollege | Leslokaal 3.2. K3. Campus UZ Gent |  | Caroe | Regularization |
-| W 10 | Donderdag | 05-03-2026 | 08:30 | 05-03-2026 | 11:30 | hoorcollege | Leslokaal 3.1. B3. Campus UZ Gent | Jasper Zuallaert |  |  |
-| W 10 | Donderdag | 05-03-2026 | 13:00 | 05-03-2026 | 16:00 | werkcollege | Lokaal 0.2 - Gertrude Elion. Blok A. Campus Heymans |  |  | Kaggle competition |
-| W 10 | Vrijdag | 06-03-2026 | 08:30 | 06-03-2026 | 11:30 | hoorcollege | Lokaal 0.2 - Gertrude Elion. Blok A. Campus Heymans | Robbin Bouwmeester |  | Ensemble + autoML + other modern classical ML |
-| W 10 | Vrijdag | 06-03-2026 | 13:00 | 06-03-2026 | 16:00 | werkcollege | Leslokaal 3.2. K3. Campus UZ Gent |  | Enrico | DT |
-| W 11 | Maandag | 09-03-2026 | 08:30 | 09-03-2026 | 11:30 | hoorcollege | Leslokaal 3.2. K3. Campus UZ Gent | Ralf Gabriels |  | Deep Neural Networks |
-| W 11 | Maandag | 09-03-2026 | 13:00 | 09-03-2026 | 16:00 | werkcollege | Leslokaal 3.2. K3. Campus UZ Gent |  | Robbe |  |
-| W 11 | Dinsdag | 10-03-2026 | 08:30 | 10-03-2026 | 11:30 | hoorcollege | Leslokaal 3.1. K3. Campus UZ Gent | Ralf Gabriels |  | CNNs |
-| W 11 | Dinsdag | 10-03-2026 | 13:00 | 10-03-2026 | 16:00 | werkcollege | Leslokaal -1.2. B3. Campus UZ Gent |  | Sander |  |
-| W 11 | Woensdag | 11-03-2026 | 08:30 | 11-03-2026 | 11:30 | hoorcollege | Lokaal 0.1 - Rosalyn Yalow. Blok A. Campus Heymans | Ralf Gabriels |  | RNNs |
-| W 11 | Woensdag | 11-03-2026 | 13:00 | 11-03-2026 | 16:00 | werkcollege | Leslokaal 3.1. K3. Campus UZ Gent |  | Robbe |  |
-| W 11 | Donderdag | 12-03-2026 | 08:30 | 12-03-2026 | 11:30 | hoorcollege | Leslokaal 3.2. K3. Campus UZ Gent | Ralf Gabriels |  | Transformers and co |
-| W 11 | Donderdag | 12-03-2026 | 13:00 | 12-03-2026 | 16:00 | werkcollege | Leslokaal 5.2. B3. Campus UZ Gent |  | Sander |  |
-| W 11 | Vrijdag | 13-03-2026 | 08:30 | 13-03-2026 | 11:30 | hoorcollege | Auditorium C. Dwarsgebouw Links. Campus UZ Gent | Ralf Gabriels |  | Generative models |
-| W 11 | Vrijdag | 13-03-2026 | 13:00 | 13-03-2026 | 16:00 | werkcollege | Leslokaal 3.1. K3. Campus UZ Gent |  | Alireza |  |
-| W 12 | Maandag | 16-03-2026 | 08:30 | 16-03-2026 | 11:30 | hoorcollege | Leslokaal 5.1. B3. Campus UZ Gent | Ralf Gabriels, Robbin Bouwmeester |  | Microteaching |
-| W 12 | Maandag | 16-03-2026 | 13:00 | 16-03-2026 | 16:00 | werkcollege | Leslokaal 5.1. B3. Campus UZ Gent |  |  |  |
-| W 25 | Donderdag | 18-06-2026 | 13:00 | 18-06-2026 | 16:00 | schriftelijke evaluatie met meerkeuzevragen, schriftelijke evaluatie met open vragen | Leslokaal 3.2. K3. Campus UZ Gent |  |  |  |
+| Datum                | Tijd          | Aard        | Lokaal, Gebouw, Campus                              | Lesgever / practicumhelper        | Onderwerp                                            |
+| -------------------- | ------------- | ----------- | --------------------------------------------------- | --------------------------------- | ---------------------------------------------------- |
+| Maandag 02-03-2026   | 08:30 - 11:30 | hoorcollege | Leslokaal 3.1. K3. Campus UZ Gent                   | Robbin Bouwmeester                | Lecture: _Introduction + regression_                 |
+| Maandag 02-03-2026   | 13:00 - 16:00 | werkcollege | Leslokaal 3.2. K3. Campus UZ Gent                   | Alireza                           | Practical: _Simple regression_                       |
+| Dinsdag 03-03-2026   | 09:00 - 11:30 | hoorcollege | Leslokaal 3.1. K3. Campus UZ Gent                   | Robbin Bouwmeester                | Lecture: _Logistic regression + regularization_      |
+| Dinsdag 03-03-2026   | 13:00 - 16:00 | werkcollege | Leslokaal -1.2. B3. Campus UZ Gent                  |                                   | Practical: _Regularization_                          |
+| Woensdag 04-03-2026  | 09:00 - 11:30 | hoorcollege | Auditorium C. Dwarsgebouw Links. Campus UZ Gent     | Robbin Bouwmeester                | Lecture: _Model complexity + bias and variance_      |
+| Woensdag 04-03-2026  | 13:00 - 16:00 | werkcollege | Leslokaal 3.2. K3. Campus UZ Gent                   | Caroe                             | Practical: _Decision trees_                          |
+| Donderdag 05-03-2026 | 09:00 - 11:30 | hoorcollege | Leslokaal 3.1. B3. Campus UZ Gent                   | Jasper Zuallaert                  | Guest lecture: _Alphafold_                           |
+| Donderdag 05-03-2026 | 13:00 - 16:00 | werkcollege | Lokaal 0.2 - Gertrude Elion. Blok A. Campus Heymans |                                   | Project: _Kaggle competition_                        |
+| Vrijdag 06-03-2026   | 09:00 - 11:30 | hoorcollege | Lokaal 0.2 - Gertrude Elion. Blok A. Campus Heymans | Robbin Bouwmeester                | Lecture: _Clustering and dimensionality reduction_   |
+| Vrijdag 06-03-2026   | 13:00 - 16:00 | werkcollege | Leslokaal 3.2. K3. Campus UZ Gent                   | Enrico                            | Practical: _Clustering and dimensionality reduction_ |
+| Maandag 09-03-2026   | 09:00 - 11:30 | hoorcollege | Leslokaal 3.2. K3. Campus UZ Gent                   | Ralf Gabriels                     | Lecture: _Neural networks_                           |
+| Maandag 09-03-2026   | 13:00 - 16:00 | werkcollege | Leslokaal 3.2. K3. Campus UZ Gent                   | Robbe                             | Practical & project                                  |
+| Dinsdag 10-03-2026   | 09:00 - 11:30 | hoorcollege | Leslokaal 3.1. K3. Campus UZ Gent                   | Ralf Gabriels                     | Lecture: _Convolutional neural networks_             |
+| Dinsdag 10-03-2026   | 13:00 - 16:00 | werkcollege | Leslokaal -1.2. B3. Campus UZ Gent                  | Sander                            | Practical & project                                  |
+| Woensdag 11-03-2026  | 09:00 - 11:30 | hoorcollege | Lokaal 0.1 - Rosalyn Yalow. Blok A. Campus Heymans  | Ralf Gabriels                     | Lecture: _Recurrent neural networks & transformers_  |
+| Woensdag 11-03-2026  | 13:00 - 16:00 | werkcollege | Leslokaal 3.1. K3. Campus UZ Gent                   | Robbe                             | Practical & project                                  |
+| Donderdag 12-03-2026 | 09:00 - 11:30 | hoorcollege | Leslokaal 3.2. K3. Campus UZ Gent                   | Ralf Gabriels                     | Lecture: _Foundation models_                         |
+| Donderdag 12-03-2026 | 13:00 - 16:00 | werkcollege | Leslokaal 5.2. B3. Campus UZ Gent                   | Sander                            | Practical & project                                  |
+| Vrijdag 13-03-2026   | 09:00 - 11:30 | hoorcollege | Auditorium C. Dwarsgebouw Links. Campus UZ Gent     | Ralf Gabriels                     | Recap and Q&A                                        |
+| Vrijdag 13-03-2026   | 13:00 - 16:00 | werkcollege | Leslokaal 3.1. K3. Campus UZ Gent                   | Alireza                           | Practical & project                                  |
+| Maandag 16-03-2026   | 09:00 - 11:30 | hoorcollege | Leslokaal 5.1. B3. Campus UZ Gent                   | Ralf Gabriels, Robbin Bouwmeester | Microteaching                                        |
+| Maandag 16-03-2026   | 13:00 - 16:00 | werkcollege | Leslokaal 5.1. B3. Campus UZ Gent                   | Ralf Gabriels, Robbin Bouwmeester | Microteaching                                        |
+| Donderdag 18-06-2026 | 13:00 - 16:00 | Examen      | Leslokaal 3.2. K3. Campus UZ Gent                   |                                   |                                                      |
 
 </details>
 
 ### Day 1 (Monday - 2nd March)
+
 <details>
 
 ---
+
 **8:30 - 9:45 | Introduction to Machine Learning (Leslokaal 3.1. K3. Campus UZ Gent)** (Robbin Bouwmeester)
 
 Lecture slides:
@@ -79,15 +87,16 @@ Lecture slides:
 
 **13:00 - 16:00 | Introduction to Machine Learning (Leslokaal 3.2. K3. Campus UZ Gent)** (Alireza Nameni)
 
-Hands on: 
+Hands on:
 
 [1.1a_Linear_regression.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_1/1.1a_Linear_regression.ipynb)
 
-[1.1b_Exercises_Linear_regression.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_1/1.1b_Exercises_Linear_regression.ipynb) 
+[1.1b_Exercises_Linear_regression.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_1/1.1b_Exercises_Linear_regression.ipynb)
 
 [1.2a_Non-linear_regression.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_1/1.2a_Non-linear_regression.ipynb)
 
 [1.2b_Exercises_Non-linear_regression.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_1/1.2b_Exercises_Non-linear_regression.ipynb)
+
 </details>
 
 ### Day 2 (Tuesday - 3rd March)
@@ -95,21 +104,22 @@ Hands on:
 <details>
 
 ---
-**8:30 - 9:45 | Logistic regression (Leslokaal 3.1. K3. Campus UZ Gent)** (Robbin Bouwmeester)
+
+**9:00 - 9:45 | Logistic regression and SVM (Leslokaal 3.1. K3. Campus UZ Gent)** (Robbin Bouwmeester)
 
 Lecture slides:
-[1_introduction.pptx](https://github.com/compomics/ML-course-VIB-2024/raw/refs/heads/master/slides/1_introduction.pptx)
+[3_logistic_regression.pptx](https://github.com/CompOmics/D012554A_2025/raw/refs/heads/main/slides/day_2/3_logistic_regression.pptx)
 
 **10:15 - 11:30 | Regularization (Leslokaal 3.1. K3. Campus UZ Gent)** (Robbin Bouwmeester)
 
 Lecture slides:
-[1_introduction.pptx](https://github.com/compomics/ML-course-VIB-2024/raw/refs/heads/master/slides/1_introduction.pptx)
+[4_regularization.pptx](https://github.com/CompOmics/D012554A_2025/raw/refs/heads/main/slides/day_2/4_regularization.pptx)
 
 ---
 
-**13:00 - 16:00 | Introduction to Machine Learning (Leslokaal -1.2. B3. Campus UZ Gent)** (Alireza Nameni)
+**13:00 - 16:00 | Logistic regression and regularization (Leslokaal -1.2. B3. Campus UZ Gent)** (Alireza Nameni)
 
-Hands on: 
+Hands on:
 
 [2.0_Regularization.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_2/2.0_Regularization.ipynb)
 
@@ -124,21 +134,26 @@ Hands on:
 <details>
 
 ---
-**8:30 - 9:45 | Logistic regression (Leslokaal 3.1. K3. Campus UZ Gent)** (Robbin Bouwmeester)
+
+**9:00 - 9:45 | Decision trees and ensembles (Leslokaal 3.1. K3. Campus UZ Gent)** (Robbin Bouwmeester)
 
 Lecture slides:
-[5_SVM.pptx](https://github.com/CompOmics/D012554A_2025/raw/refs/heads/main/slides/day_3/5_SVM.pptx)
-
-**10:15 - 11:30 | Regularization (Leslokaal 3.1. K3. Campus UZ Gent)** (Robbin Bouwmeester)
+[5_DecisionTrees.pptx](https://github.com/CompOmics/D012554A_2025/raw/refs/heads/main/slides/day_3/5_DecisionTrees.pptx)
 
 Lecture slides:
 [6_ensemble_learning.pptx](https://github.com/CompOmics/D012554A_2025/raw/refs/heads/main/slides/day_3/6_ensemble_learning.pptx)
 
+**10:15 - 11:30 | Kaggle and hands on (Leslokaal 3.1. K3. Campus UZ Gent)** (Robbin Bouwmeester)
+
+[3.1a_Histone_marks_dt.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_3/3.1a_Histone_marks_dt.ipynb)
+
+[3.1b_Exercises_Histone_marks_dt.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_3/3.1b_Exercises_Histone_marks_dt.ipynb)
+
 ---
 
-**13:00 - 16:00 | Introduction to Machine Learning (Leslokaal -1.2. B3. Campus UZ Gent)** (Caroe Jachmoenn)
+**13:00 - 16:00 | Decision trees and ensembles (Lokaal Leslokaal 3.2, K3, Campus UZ Gent . Campus UZ Gent)** (Caroe Jachmoenn)
 
-Hands on: 
+Hands on:
 
 [3.1a_Histone_marks_dt.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_3/3.1a_Histone_marks_dt.ipynb)
 
@@ -146,9 +161,165 @@ Hands on:
 
 </details>
 
+### Day 4 (Thursday - 5th March)
+
+<details>
+
+---
+
+**9:00 - 11:30 | AlphaFold and co (Leslokaal 3.1. B3. Campus UZ Gent)** (Jasper Zuallaert)
+
+Lecture slides:
+
+[20260303_AlphaFold_guest_lecture_annotated.pptx](https://github.com/CompOmics/D012554A_2025/raw/refs/heads/main/slides/day_4/20260303_AlphaFold_guest_lecture_annotated.pptx)
+
+---
+
+**13:00 - 16:00 | Kaggle/microteaching (Lokaal 0.2 - Gertrude Elion. Blok A. Campus Heymans)** (Arthur Declercq)
+
+</details>
+
 ### Day 5 (Friday - 6th March)
 
 <details>
+
+---
+
+**9:00 - 9:45 | Clustering & dimensionality reduction (Lokaal 0.2 - Gertrude Elion. Blok A. Campus Heymans)** (Robbin Bouwmeester)
+
+Lecture slides:
+[7_clustering.pptx](https://github.com/CompOmics/D012554A_2025/raw/refs/heads/main/slides/day_5/7_clustering.pptx)
+
+Lecture slides:
+[8_dimensionality_reduction.pptx](https://github.com/CompOmics/D012554A_2025/raw/refs/heads/main/slides/day_5/8_dimensionality_reduction.pptx)
+
+**10:15 - 11:30 | Kaggle (Lokaal 0.2 - Gertrude Elion. Blok A. Campus Heymans)** (Robbin Bouwmeester)
+
+---
+
+**13:00 - 16:00 | Kaggle/excercises/microteaching (Leslokaal 3.2. K3. Campus UZ Gent)** (Enrico Massignani)
+
+Hands on:
+
+[5.1a_Clustering.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_5/5.1a_Clustering.ipynb)
+
+[5.1b_Exercises_Clustering.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_5/5.1b_Exercises_Clustering.ipynb)
+
+[5.2a_Dimensionality_reduction.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_5/5.2a_Dimensionality_reduction.ipynb)
+
+[5.2b_Exercises_Dimensionality_reduction.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_5/5.2b_Exercises_Dimensionality_reduction.ipynb)
+
+</details>
+
+### Day 6 (Monday - 9th March)
+
+<details>
+
+---
+
+**9:00 - 11:30 | Neural networks (Leslokaal 3.2. K3. Campus UZ Gent)** (Ralf Gabriels)
+
+Lecture slides:
+
+[Neural networks](https://github.com/CompOmics/D012554A_2025/raw/refs/heads/main/slides/day_6/neural-networks.pdf)
+
+---
+
+**13:00 - 16:00 | Kaggle/excercises (Leslokaal 3.2. K3. Campus UZ Gent)** (Robbe Devreese)
+
+Hands on:
+
+[1-neural-networks.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_6/1-neural-networks.ipynb)
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/compomics/D012554A_2025/blob/main/notebooks/day_6/1-neural-networks.ipynb)
+
+[2-pytorch-lightning.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_6/2-pytorch-lightning.ipynb)
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/compomics/D012554A_2025/blob/main/notebooks/day_6/2-pytorch-lightning.ipynb)
+
+</details>
+
+### Day 7 (Tuesday - 10th March)
+
+<details>
+
+---
+
+**9:00 - 11:30 | Convolutional neural networks (Leslokaal 3.1. K3. Campus UZ Gent)** (Ralf Gabriels)
+
+Lecture slides:
+
+[Neural networks](https://github.com/CompOmics/D012554A_2025/raw/refs/heads/main/slides/day_7/convolutional-neural-networks.pdf)
+
+---
+
+**13:00 - 16:00 | Kaggle/excercises (Leslokaal -1.2. B3. Campus UZ Gent)** (Sander Heyndrickx)
+
+Hands on:
+
+[3-convolutional-neural-networks.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_7/3-convolutional-neural-networks.ipynb)
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/compomics/D012554A_2025/blob/main/notebooks/day_7/3-convolutional-neural-networks.ipynb)
+
+</details>
+
+### Day 8 (Wednesday - 11th March)
+
+<details>
+
+---
+
+**9:00 - 11:30 | Recurrent neural networks & transformers (Lokaal 0.1 - Rosalyn Yalow. Blok A. Campus Heymans)** (Ralf Gabriels)
+
+[Recurrent neural networks & transformers](https://github.com/CompOmics/D012554A_2025/raw/refs/heads/main/slides/day_8/recurrent-neural-networks-transformers.pdf)
+
+---
+
+**13:00 - 16:00 | Kaggle/excercises (Leslokaal 3.1. K3. Campus UZ Gent)** (Robbe Devreese)
+
+Hands on:
+
+[4-recurrent-neural-networks.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_8/4-recurrent-neural-networks.ipynb)
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/compomics/D012554A_2025/blob/main/notebooks/day_8/4-recurrent-neural-networks.ipynb)
+
+</details>
+
+### Day 9 (Thursday - 12th March)
+
+<details>
+
+---
+
+**9:00 - 11:30 | Foundation models (Leslokaal 3.2. K3. Campus UZ Gent)** (Ralf Gabriels)
+
+[Foundation models](https://github.com/CompOmics/D012554A_2025/raw/refs/heads/main/slides/day_9/foundation-models.pdf)
+
+---
+
+**13:00 - 16:00 | Kaggle/excercises (Leslokaal 3.1. K3. Campus UZ Gent)** (Robbe Devreese)
+
+Hands on:
+
+[5-foundation-models.ipynb](https://github.com/CompOmics/D012554A_2025/blob/main/notebooks/day_9/5-foundation-models.ipynb)
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/compomics/D012554A_2025/blob/main/notebooks/day_9/5-foundation-models.ipynb)
+
+</details>
+
+### Day 10 (Friday - 13th March)
+
+<details>
+
+---
+
+**9:00 - 11:30 | Recap** (Ralf Gabriels & Robbin Bouwmeester)
+
+ [Classical ML recap](https://github.com/CompOmics/D012554A_2025/raw/refs/heads/main/slides/day_10/recap_classical_ml.pptx)
+
+---
+
+**13:00 - 16:00 | Kaggle/microteaching** (Alireza Nameni)
 
 
 </details>
@@ -164,7 +335,7 @@ Hands on:
 
 ## Contact
 
-Ralf Gabriels (ralf.gabriels@ugent.be) & Robbin Bouwmeester (robbin.bouwmeester@ugent.be) 
+Ralf Gabriels (ralf.gabriels@ugent.be) & Robbin Bouwmeester (robbin.bouwmeester@ugent.be)
 
 ## Acknowledgements
 
